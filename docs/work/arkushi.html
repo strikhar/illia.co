@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" data-theme="superr" data-root="../" data-slug="arkushi" data-tone="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arkushi: the largest legal library of Ukrainian poetry | Illia Strikhar</title>
+  <meta name="description" content="How I design, build and run Arkushi, the largest legal collection of Ukrainian poetry, on iOS, Android and the web, with Claude.">
+  <meta property="og:title" content="Arkushi: the largest legal library of Ukrainian poetry">
+  <link rel="icon" href="../assets/favicon.svg?v=8" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Geist:wght@400..700&family=Geist+Mono:wght@300..400&family=Shantell+Sans:wght@700&family=Besley:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css?v=100">
+  <link rel="stylesheet" href="../css/site.css?v=100">
+  <link rel="stylesheet" href="../css/v3.css?v=100">
+  <link rel="stylesheet" href="../css/v4.css?v=100">
+  <link rel="stylesheet" href="../css/case-media.css?v=100">
+</head>
+<body data-page="case-study">
+  <header data-header></header>
+
+  <main>
+    <section class="cs-hero container">
+      <div class="cs-titlerow"><img class="cs-logo" src="../assets/logos/arkushi.png?v=1" alt="" width="56" height="56" style="view-transition-name:logo-arkushi" onerror="this.remove()"><h1 class="reveal">Arkushi: the largest legal library of Ukrainian poetry</h1></div>
+
+      <div class="card overview reveal" style="--reveal-delay:120ms">
+        <div><h4>Overview</h4><p>Arkushi is the largest legal collection of Ukrainian poetry: more than 4,900 poems by 119 poets, free on iOS, Android and the web. I started it in 2020, and two developers built the first apps with me. Since December 2026 I've been designing, building and running all of it on my own, with Claude.</p></div>
+        <div><h4>My role</h4><p>Founder. Design, code and content, with Claude</p></div>
+        <div><h4>Timeline</h4><p>2020 to now. On my own since December 2026</p></div>
+        <div><h4>Platforms</h4><p><a href="https://apps.apple.com/us/app/id1500310604" target="_blank" rel="noopener">iOS</a>, <a href="https://play.google.com/store/apps/details?id=com.arkushi.poetryapp" target="_blank" rel="noopener">Android</a>, web</p></div>
+      </div>
+
+      <div class="impact reveal" style="--reveal-delay:200ms">
+        <div class="stat"><div class="stat__num">4,900+</div><div class="stat__label">Poems by 119 poets</div><div class="stat__body">The largest legal collection of Ukrainian poetry, free to read.</div></div>
+        <div class="stat"><div class="stat__num">No. 31</div><div class="stat__label">Among free book apps in Ukraine</div><div class="stat__body">In the App Store on December 18, 2026. Rated 5.0 from 252 ratings.</div></div>
+        <div class="stat"><div class="stat__num">4,671</div><div class="stat__label">Followers on social media</div><div class="stat__body">Across Instagram, X, Threads and Facebook. And more than 5,000 downloads on Google Play, where it’s rated 4.6.</div></div>
+      </div>
+
+      <div class="media" style="view-transition-name:cover-arkushi"><div class="cs-vid"><video src="../assets/work/arkushi/20-three-places.mp4" poster="../assets/work/arkushi/20-three-places-poster.webp" width="1600" height="1000" muted loop playsinline preload="metadata" aria-label="Animation: Browse poets, save a poem, then open a collection: the website, the iPhone app and the Android app side by side"></video></div></div>
+    </section>
+
+    <div class="container--narrow cs-body">
+      <section class="cs-section" id="why" data-toc="Why">
+        <h2>Poems few people know</h2>
+        <div class="prose"><p>There are a lot of wonderful Ukrainian poets that hardly anyone has heard of, and Ukrainian poetry is much more than what you read at school. I wanted all of it in one place, free and legal. During the war, keeping that culture alive matters even more.</p><p>Ukrainian media picked it up. When the app came out in 2023, <a href="https://ain.ua/2023/09/12/vyjshov-ios-dodatok-arkushi-iz-virshamy-shevchenka-lesi-ukrayinky-ta-inshyh-poetiv/" target="_blank" rel="noopener">AIN</a>, <a href="https://www.wonderzine.me/wonderzine/culture/culture/17147-scho-zavantazhiti-zastosunok-arkushi-z-ukrayinskoyu-poezieyu" target="_blank" rel="noopener">Wonderzine</a>, <a href="https://mezha.media/2023/09/28/zastosunok-arkushi/" target="_blank" rel="noopener">Mezha</a> and <a href="https://maximum.fm/vijshov-mobilnij-zastosunok-arkushi-najbilsha-biblioteka-ukrayinskoyi-poeziyi_n211246" target="_blank" rel="noopener">Radio Maximum</a> wrote about it. <a href="https://suspilne.media/culture/771315-mobilnij-zastosunok-arkusi-zapustiv-odnojmennij-sajt-iz-virsami-ukrainskih-poetiv/" target="_blank" rel="noopener">Suspilne Culture</a> and <a href="https://chytomo.com/mobilnyj-dodatok-arkushi-zapustyv-sajt-iz-virshamy-ukrainskykh-poetiv/" target="_blank" rel="noopener">Chytomo</a> covered the website when it launched, and Arkushi has been featured on Ukrainian TV too.</p></div>
+      </section>
+
+      <section class="cs-section" id="apps-and-site" data-toc="Apps and site">
+        <h2>From Figma to iOS, Android and the web</h2>
+        <div class="prose"><p>I design the screens in Figma, and Claude writes most of the code. I try every version, change what feels off and decide what ships. That's how I now run on my own what used to take a team.</p><p>The website and both apps share one library, so when I add a poem, it shows up everywhere. You can browse by poet or by collection, from the Baroque to poems by people defending Ukraine today.</p></div>
+      </section>
+
+      <section class="cs-section" id="content" data-toc="Content">
+        <h2>Content is part of design</h2>
+        <div class="prose"><p>I don't feel bound by Figma, or by the idea of what a designer is supposed to do. I design the app, but I also choose the poems, build the tools I need and plan what we post.</p><p>I think about content because it decides whether anyone cares. A poem on a plain page is easy to scroll past. Set it in huge type, or next to a portrait of the person who wrote it, and someone might stop, read it and fall in love with a poet they'd never heard of.</p><p>Making each card by hand took too long, so I built a generator with Claude. I pick a poem, a layout and a color, and it makes the card and drafts the caption. One poem can become a quiet page of text, a portrait or a poster.</p></div>
+        <figure class="figure"><div class="media media--auto"><div class="cs-vid"><video src="../assets/work/arkushi/21-generator.mp4" poster="../assets/work/arkushi/21-generator-poster.webp" width="1600" height="1000" muted loop playsinline preload="metadata" aria-label="Animation: The same poem as text, as a portrait and as a number"></video></div></div><figcaption class="figcaption">The same poem as text, as a portrait and as a number</figcaption></figure>
+        <figure class="figure"><div class="media media--auto"><div class="cs-vid"><video src="../assets/work/arkushi/22-ideas.mp4" poster="../assets/work/arkushi/22-ideas-poster.webp" width="1600" height="336" muted loop playsinline preload="metadata" aria-label="Animation: Or ask for nine ideas at once"></video></div></div><figcaption class="figcaption">Or ask for nine ideas at once</figcaption></figure>
+        <div class="prose"><p>My first cards looked bland. I went back to the literary magazines I enjoy and redesigned them with flat, bright colors, very large type and halftone portraits.</p></div>
+        <figure class="figure"><div class="media media--auto"><img loading="lazy" decoding="async" src="../assets/work/arkushi/01-posts.webp" width="3712" height="900" alt="Cards from the first month"></div><figcaption class="figcaption">Cards from the first month</figcaption></figure>
+      </section>
+
+      <section class="cs-section" id="calendar" data-toc="Calendar">
+        <h2>A calendar that fills itself</h2>
+        <div class="prose"><p>Claude looks for new poems, poets' anniversaries and poetry news, and plans posts about a month ahead. I approve each one, skip it or send it back with a note, and the note becomes a rule for next time.</p></div>
+        <figure class="figure"><div class="media media--auto"><div class="cs-vid"><video src="../assets/work/arkushi/23-calendar.mp4" poster="../assets/work/arkushi/23-calendar-poster.webp" width="1600" height="1000" muted loop playsinline preload="metadata" aria-label="Animation: Open a post, flip through it, approve it, and see how the profile will look"></video></div></div><figcaption class="figcaption">Open a post, flip through it, approve it, and see how the profile will look</figcaption></figure>
+        <div class="prose"><p>Approved posts go from the calendar to Buffer through MCP, or to Meta Business Suite, and then out to Instagram, X and Threads.</p><p>Claude plans and drafts, but it never writes or edits a poem. Those words belong to the poets.</p></div>
+      </section>
+
+      <section class="cs-section" id="next" data-toc="Next">
+        <h2>What's next</h2>
+        <div class="prose"><p>I plan to grow Arkushi into one of the leading poetry publishers in Ukraine.</p><p>It starts with new voices. Poets keep messaging me to ask if they can add their poems, so I'm going to open submissions and curate what comes in, including poetry written during the war. I also plan to work with audio platforms, so people can listen to the poems as well as read them.</p><p>Then come classes and workshops on writing poetry. I believe writing a poem is a way to speak your soul out, and it works just like therapy. It also lets us play with words and be children again.</p></div>
+      </section>
+    </div>
+
+    <section class="container more-work" data-more-work></section>
+  </main>
+
+  <footer data-footer></footer>
+  <script src="../js/data.js?v=111"></script>
+  <script src="../js/mark.js?v=110"></script>
+  <script src="../js/site.js?v=110"></script>
+  <script src="../js/quotes.js?v=110"></script>
+  <script src="../js/tweaks.js?v=110"></script>
+  <script src="../js/gift.js?v=110"></script>
+  <script src="../js/illia-llm.js?v=110"></script>
+  <script src="../js/case-study.js?v=110"></script>
+  <script src="../js/case-extras.js?v=110"></script>
+  <script src="../js/case-media.js?v=110"></script>
+</body>
+</html>

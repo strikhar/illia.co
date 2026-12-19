@@ -1,0 +1,24 @@
+# Illia Strikhar
+
+> Senior Product Designer and Design Engineer based in New York. Designs and builds with AI. Currently at Giftly; previously Head of Product Design at Variant3D (LOOP, a CAD platform for 3D-knitted products) and Nifty. Designs products that feel personal, magical and deeply human.
+
+Site: https://illia.co/
+Email: hi@illia.co
+LinkedIn: https://www.linkedin.com/in/strikhar/
+Résumé: https://illia.co/assets/Illia-Strikhar-CV.pdf
+
+## Case studies
+- [Giftly](https://illia.co/work/giftly.html): Senior Product Designer, 2024 – now. I redesigned the gift marketplace on one design system, then the flows people use most: Home, Calendar, Events and social gifting. Conversion doubled after the redesign.
+- [SOAX](https://illia.co/work/soax.html): Lead UX/UI Designer, 2023 – 2024. I redesigned the website of a proxy and data-collection platform: 30+ responsive pages on one design system. The designs are still in use.
+- [Agenteur](https://illia.co/work/agenteur.html): Product Designer (0→1 MVP), 2023. A platform that matches companies with engineers using big data, psychological analysis and neuroscience. I ran the interviews and designed the MVP: landing pages, web app and emails.
+- [Atrium](https://illia.co/work/atriumhq.html): Product Designer, 2022 – 2024. An AI-powered sales management platform used by 150+ sales teams. I designed Sales Coach, Goals, Meetings, Org Chart and Playbooks from scratch, redesigned atriumhq.com, and built the design system that product, marketing and engineering share.
+- [Hirement](https://illia.co/work/hirement.html): Sole Designer (0→1), Toptal. A web platform for structured interviews. Logo, a lightweight design system and the full product UI in two and a half months, working directly with the founder.
+- [Seated](https://illia.co/work/seated.html): Sole UX/UI Designer, 2020. I took the brand identity UENO created for Seated into its presale pages, ticket booking in light and dark, the artist dashboard and emails. Thousands of artists and tens of millions of fans use it.
+- [SlowCOVIDNC & COVIDWISE](https://illia.co/work/covid-apps.html): Product Designer, 2020. Two official US COVID-19 exposure notification apps: COVIDWISE for Virginia (300k+ downloads in week one, 2.5M+ users) and SlowCOVIDNC for North Carolina. I designed the apps, their flows and the illustrations that explain how exposure notifications work.
+- [Nifty](https://illia.co/work/nifty.html): Founding / Head of Product Design, 2016 – 2022. I was the founding designer of this project management platform. I led UX from MVP to full launch on web, iOS, Android and Mac, and built the design system they share.
+- [Matter](https://illia.co/work/matter.html): 2025 – now. An emotional-fitness iOS app, picked as Apple's App of the Day multiple times. It's under NDA, so ask me for the passcode. (passcode-protected)
+
+## Other pages
+- [About](https://illia.co/about.html): experience, process, values, toolkit
+- [Contact](https://illia.co/contact.html): email and links
+- [Experiments](https://illia.co/vibe-coded.html): things built with AI

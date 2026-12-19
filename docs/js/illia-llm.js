@@ -67,6 +67,7 @@
   const state = { open: false, messages: [], typing: false, pendingQuote: null, suggestions: [...SUGGESTED_QUESTIONS], shown: new Set(SUGGESTED_QUESTIONS) };
   let typingTimer = null;
 
+  const PHOTO = (document.documentElement.dataset.root || "./") + "assets/about/portfolio-photo-sm.jpg";
   const aside = document.createElement("aside");
   aside.className = "llm-sidebar";
   aside.setAttribute("aria-hidden", "true");
@@ -74,8 +75,8 @@
   aside.dataset.llmSidebar = "";
   aside.innerHTML = `
     <div class="llm-head">
-      <div class="llm-title"><span class="spark" aria-hidden="true">✦</span> Illia LLM
-        <span class="llm-info" tabindex="0">ⓘ<span class="llm-info__tip">A little chatbot I vibe-coded for fun — not a live model, just pre-written answers. Ask about a case study, my process, hiring, or what I do outside of work.</span></span>
+      <div class="llm-title"><img class="llm-me" src="${PHOTO}" alt="" width="32" height="32">Illia LLM
+        <span class="llm-info" tabindex="0">ⓘ<span class="llm-info__tip">A little chatbot I vibe-coded for fun. The answers are pre-written. Ask about a case study, my process, hiring, or what I do outside of work.</span></span>
       </div>
       <div class="llm-head__actions">
         <button type="button" data-llm-reset aria-label="Reset conversation" title="Reset">↺</button>
@@ -98,9 +99,9 @@
 
   function render() {
     let html = "";
-    if (!state.messages.length) html += `<p class="llm-welcome">Hey, I'm Illia LLM — the pre-written version of him, anyway.</p>`;
+    if (!state.messages.length) html += `<div class="llm-hello"><img class="llm-hello__photo" src="${PHOTO}" alt="Illia Strikhar" width="88" height="88"><p class="llm-welcome">Hey, I'm Illia LLM, the pre-written version of him.</p></div>`;
     state.messages.forEach((m) => {
-      html += `<div class="llm-msg"><div class="llm-msg__who">${m.role === "user" ? "You" : "Illia LLM"}</div>`;
+      html += `<div class="llm-msg"><div class="llm-msg__who">${m.role === "user" ? "You" : `<img class="llm-me llm-me--sm" src="${PHOTO}" alt="" width="18" height="18">Illia LLM`}</div>`;
       if (m.quote) html += `<div class="llm-msg__quote">“${escHtml(m.quote)}”</div>`;
       html += `<div class="llm-msg__body">${m.role === "bot" ? renderAnswer(m.text) + renderCards(m.cards) : `<p>${escHtml(m.text)}</p>`}</div></div>`;
     });
@@ -172,7 +173,7 @@
       pill = document.createElement("button");
       pill.type = "button";
       pill.className = "ask-pill";
-      pill.innerHTML = '<span class="spark" aria-hidden="true">✦</span> Ask Illia LLM';
+      pill.innerHTML = 'Ask Illia LLM';
       pill.addEventListener("mousedown", (e) => e.preventDefault());
       pill.addEventListener("click", () => { const q = window.getSelection().toString().trim().slice(0, 240); open(q); removePill(); });
       document.body.append(pill);

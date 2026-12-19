@@ -4,27 +4,27 @@
 
 :root,
 :root[data-theme="superr"] {
-  /* colour */
-  --bg: #fdfbf9;
-  --bg-2: #f7efe9;
-  --bg-3: #fffbf7;
-  --paper: #ffffff;
-  --ink: #171717;
-  --ink-2: #5c4a36;
-  --ink-brown: #2b1a07;
-  --muted: #8a7b6a;
-  --line: rgba(141, 113, 90, 0.14);
-  --line-strong: rgba(43, 26, 7, 0.28);
-  --accent: #ff6f1e;
-  --accent-deep: #ce500a;
-  --accent-soft: #ffe8d9;
-  --accent-ink: #fdfbf9;
+  /* colour — warm black & white; colour comes from the work itself (screenshots, covers) */
+  --bg: #f5f4ed;
+  --bg-2: #ecebe1;
+  --bg-3: #faf9f4;
+  --paper: #fdfcf8;
+  --ink: #111111;
+  --ink-2: #3f3d37;
+  --ink-brown: #111111;
+  --muted: #7b786c;
+  --line: rgba(17, 17, 17, 0.12);
+  --line-strong: rgba(17, 17, 17, 0.32);
+  --accent: #111111;
+  --accent-deep: #000000;
+  --accent-soft: #e7e5d9;
+  --accent-ink: #f5f4ed;
   --pink: #ff66cf;
   --green: #22c55e;
   --blue: #3b82f6;
-  --dark: #2b1a07;
-  --dark-ink: #fdfbf9;
-  --focus: #ff6f1e;
+  --dark: #111111;
+  --dark-ink: #f5f4ed;
+  --focus: #111111;
 
   /* type */
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;

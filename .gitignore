@@ -3,3 +3,6 @@
 Projects/
 Voice & tone/
 node_modules/
+
+# Trial-licensed fonts (Exposure VAR, ABC Diatype): local mock-ups only. Buy web licences before publishing.
+docs/assets/fonts/
