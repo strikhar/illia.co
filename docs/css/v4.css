@@ -1037,8 +1037,8 @@ body[data-page="about"] .section-head h2 { font-size: clamp(30px, 4vw, 48px); }
 .exp-card--half { margin: 0; scroll-margin-top: 24px; }
 .exp-card--half .exp-card__text { grid-template-columns: minmax(0, 1fr); gap: 6px; }
 .exp-more { display: grid; gap: 16px; align-content: start; }
-.exp-more .placeholder-card { min-height: 180px; }
-@media (max-width: 760px) { .exp-grid { grid-template-columns: minmax(0, 1fr); } .exp-more .placeholder-card { min-height: 150px; } }
+.exp-more .placeholder-card { min-height: 180px; aspect-ratio: 496 / 343; }   /* as tall as the media next to it */
+@media (max-width: 760px) { .exp-grid { grid-template-columns: minmax(0, 1fr); } .exp-more .placeholder-card { min-height: 150px; aspect-ratio: auto; } }
 /* overview card: an odd cell out takes the full row, and no stray edge on the right */
 .cs-hero .overview > div { border-right: 0; }
 .cs-hero .overview > div:last-child:nth-child(even) { grid-column: 1 / -1; }
