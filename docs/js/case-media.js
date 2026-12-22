@@ -13,3 +13,19 @@
     new IntersectionObserver(([e]) => { if (!e.isIntersecting) v.pause(); else if (!stopped) v.play().catch(() => {}); }, { threshold: 0.25 }).observe(v);
   });
 })();
+
+/* .site-embed: the button swaps the video for the live website, in the same spot, so nothing loads (or catches your scroll) until you ask.
+   Without JavaScript, or with cmd/ctrl-click, the button is a normal link to the site. */
+document.querySelectorAll(".site-embed").forEach((box) => {
+  const go = box.querySelector(".site-embed__go");
+  go.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    const f = document.createElement("iframe");
+    f.title = box.dataset.title; f.allow = "camera; clipboard-write; fullscreen"; f.src = go.href;
+    box.querySelector("video").pause();
+    box.classList.add("is-live");
+    box.replaceChildren(f);
+    f.focus();
+  });
+});
