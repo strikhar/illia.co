@@ -45,3 +45,9 @@
 .flow figcaption { margin-top: 16px; font-size: 18px; line-height: 1.35; color: var(--ink); }
 .cs-flow li + li::before { font-size: 24px; left: -27px; color: var(--ink); }
 @media (max-width: 720px) { .flow ol { grid-template-columns: minmax(0, 1fr); gap: 68px; } .flow li + li::before { left: 50%; top: -52px; width: 20px; height: 40px; margin-left: -10px; clip-path: polygon(44% 0, 44% 70%, 0 70%, 50% 100%, 100% 70%, 56% 70%, 56% 0); } }
+
+/* ---------- a live website inside a case study: the video plays until you press the button, then the real site takes its place ---------- */
+.site-embed__go { display: table; margin: clamp(20px, 3vw, 32px) auto 0; }
+.site-embed iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; border: 0; border-radius: 8px; background: #fff; box-shadow: 0 22px 44px -18px rgba(20, 20, 19, .4); }
+/* phones: a tall frame, drawn at 80% so the site gets a full phone's width to lay itself out in */
+@media (max-width: 720px) { .site-embed.is-live { --h: min(70svh, 620px); height: var(--h); } .site-embed iframe { aspect-ratio: auto; width: 125%; height: calc(var(--h) * 1.25); scale: .8; transform-origin: 0 0; } }
