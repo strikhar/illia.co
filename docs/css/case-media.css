@@ -1,0 +1,47 @@
+/* case-media.css — videos with a pause button, and left-to-right "flow" strips. Used by case studies that show interactions. */
+.cs-vid { position: relative; }
+.cs-vid video { width: 100%; height: auto; border-radius: 8px; box-shadow: 0 22px 44px -18px rgba(20, 20, 19, .4); }
+.cs-vid__btn { position: absolute; right: 12px; bottom: 12px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(17, 17, 17, .68); color: #fff; display: grid; place-items: center; cursor: pointer; }
+.cs-vid__btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.cs-vid__btn svg { width: 16px; height: 16px; fill: currentColor; }
+.cs-flow { list-style: none; margin: 28px 0; padding: 4px 0 12px; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(230px, 1fr); gap: 32px; overflow-x: auto; scroll-snap-type: x proximity; }
+.cs-flow:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.cs-flow li { position: relative; scroll-snap-align: start; min-width: 0; }
+.cs-flow li + li::before { content: "→"; position: absolute; left: -24px; top: 26%; color: var(--muted); }
+.cs-flow .figure { margin: 0; }
+.cs-flow .figure .media { padding: 0; }
+.cs-flow .media img { filter: none; border-radius: 0; }
+@media (min-width: 900px) { .cs-flow { grid-auto-columns: minmax(0, 1fr); } }
+/* let the flow scroll inside the page instead of stretching it on phones */
+.cs-body, .cs-body > .cs-section, .cs-flow { min-width: 0; max-width: 100%; }
+.cs-body > .cs-section { grid-template-columns: minmax(0, 1fr); }
+/* phone-shaped screens: keep them phone-sized, with the phone's corners */
+.cs-vid.is-phone { width: min(100%, 340px); margin-inline: auto; }
+.cs-vid.is-phone video { border-radius: 13.5% / 6.2%; }
+.media img.is-phone { width: min(100%, 340px); height: auto; margin-inline: auto; display: block; }
+.cs-hero .cs-vid.is-phone { width: min(100%, 320px); }
+.cs-flow .media { background: none; }
+.cs-table { width: 100%; max-width: 560px; border-collapse: collapse; margin: 24px 0; font-size: 16px; }
+.cs-table th, .cs-table td { text-align: left; padding: 12px 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+.cs-table thead th { color: var(--muted); font-size: 13px; }
+.cs-table td:last-child, .cs-table thead th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+/* the pause button sits beside a phone, not on its tab bar, when there is room */
+@media (min-width: 1000px) { .cs-vid.is-phone .cs-vid__btn { right: -60px; bottom: 0; } }
+/* elsewhere it sits in the corner of the backdrop, so it never covers a control in the video */
+@media (min-width: 1000px) { .cs-vid:not(.is-phone) .cs-vid__btn { width: 34px; height: 34px; right: -37px; bottom: -37px; } .cs-vid:not(.is-phone) .cs-vid__btn svg { width: 12px; height: 12px; } [data-tone="dark"] .cs-vid__btn { background: rgba(255, 255, 255, .18); } }
+
+/* labels above a plain flow strip */
+.cs-section h4.cs-flowname.cs-flowname { font-variation-settings: var(--h-vars, normal); font-family: var(--font-display); font-size: clamp(30px, 3.4vw, 42px); font-weight: 500; line-height: 1.05; letter-spacing: -.03em; text-transform: none; color: var(--ink); margin: 44px 0 0; }
+
+/* ---------- a still user flow: Before above, Now below ---------- */
+.flow { margin: 44px 0 0; } .flow + .flow { margin-top: 52px; padding-top: 44px; border-top: 1px solid var(--line); margin-bottom: 32px; }
+.flow h3 { margin: 0 0 20px; font-family: var(--font-display); font-weight: 500; font-size: clamp(30px, 3.4vw, 42px); line-height: 1.05; letter-spacing: -.03em; }
+.flow ol { --gap: 64px; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: var(--gap); }
+.flow li { position: relative; margin: 0; } .flow figure { margin: 0; }
+.flow li + li::before { content: ""; position: absolute; left: calc(var(--gap) * -1 + 10px); width: calc(var(--gap) - 20px); top: calc(var(--shot, 130px) - 10px); height: 20px; background: var(--ink); clip-path: polygon(0 44%, 76% 44%, 76% 0, 100% 50%, 76% 100%, 76% 56%, 0 56%); }
+.media.flow__screen { position: relative; padding: 0; overflow: hidden; border-radius: 10px; background: #fff; box-shadow: 0 0 0 1px rgba(20, 20, 19, .12), 0 16px 30px -18px rgba(20, 20, 19, .3); }
+.media.flow__screen img { position: absolute; max-width: none; height: auto; border-radius: 0; box-shadow: none; filter: none; transform: none; }
+.flow__mark { position: absolute; border-radius: 8px; box-shadow: 0 0 0 3px #d8643a, 0 0 0 8px rgba(216, 100, 58, .2); pointer-events: none; }
+.flow figcaption { margin-top: 16px; font-size: 18px; line-height: 1.35; color: var(--ink); }
+.cs-flow li + li::before { font-size: 24px; left: -27px; color: var(--ink); }
+@media (max-width: 720px) { .flow ol { grid-template-columns: minmax(0, 1fr); gap: 68px; } .flow li + li::before { left: 50%; top: -52px; width: 20px; height: 40px; margin-left: -10px; clip-path: polygon(44% 0, 44% 70%, 0 70%, 50% 100%, 100% 70%, 56% 70%, 56% 0); } }

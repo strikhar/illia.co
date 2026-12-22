@@ -8,9 +8,9 @@ Portfolio site for Illia Strikhar. Static HTML/CSS/JS, no build step, hosted on 
 docs/                  ← everything that gets published
   index.html           Home (hero, about teaser, work timeline, side projects, testimonials, contact)
   about.html           About (process, journey, values, skills)
-  vibe-coded.html      Placeholder page for vibe-coded projects
+  vibe-coded.html      Experiments: Arkushi, snip, Folio, Freebike
   404.html             Not-found page (easter egg: the lock is asleep)
-  work/*.html          Case studies: giftly, agenteur, seated, nifty; matter is passcode-locked
+  work/*.html          Case studies and experiments; matter is passcode-locked
   css/tokens.css       Design tokens for both themes (superr = default, david = alternate)
   css/site.css         All component styles
   js/data.js           Shared content: nav, projects, testimonials, Illia LLM answers
@@ -51,6 +51,8 @@ and paste the hash into `data-hash`. This is polite gating for a static host, no
 - Case-study prose lives in each `work/*.html`. Shared summaries, covers, and tags live in `js/data.js` (Home timeline and Illia LLM cards read from there).
 - Illia LLM answers: `js/data.js` → `ANSWERS` (keywords → answer, optional cards). Suggested and follow-up questions are in the same file.
 - Replace low-res screenshots in `docs/assets/work/<project>/` — same filenames, nothing else to change.
+
+- After adding or changing a project, run `node tools/build-seo.js`. It refreshes the hidden project list in `index.html` and `docs/llms.txt`.
 
 ## Easter eggs (see design-superr.md §9)
 

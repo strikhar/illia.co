@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-theme="superr" data-root="../" data-slug="folio" data-tone="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Folio: my first experiment with Claude | Illia Strikhar</title>
+  <meta name="description" content="Folio is a Figma plugin that turns screens and a few notes into a draft case study. My first experiment with Claude, built for myself.">
+  <meta property="og:title" content="Folio: my first experiment with Claude">
+  <link rel="icon" href="../assets/favicon.svg?v=8" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Geist:wght@400..700&family=Geist+Mono:wght@300..400&family=Shantell+Sans:wght@700&family=Besley:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css?v=100">
+  <link rel="stylesheet" href="../css/site.css?v=100">
+  <link rel="stylesheet" href="../css/v3.css?v=100">
+  <link rel="stylesheet" href="../css/v4.css?v=100">
+  <link rel="stylesheet" href="../css/case-media.css?v=100">
+</head>
+<body data-page="case-study">
+  <header data-header></header>
+
+  <main>
+    <section class="cs-hero container">
+      <div class="cs-titlerow"><img class="cs-logo" src="../assets/logos/folio.png?v=1" alt="" width="56" height="56" style="view-transition-name:logo-folio" onerror="this.remove()"><h1 class="reveal">Folio: my first experiment with Claude</h1></div>
+
+      <div class="card overview reveal" style="--reveal-delay:120ms">
+        <div><h4>Overview</h4><p>Folio is a Figma plugin that turns your screens and a few notes into a draft case study. I designed and built it for myself and never launched it.</p></div>
+        <div><h4>My role</h4><p>Design and code, with Claude</p></div>
+        <div><h4>Timeline</h4><p>June to August 2026</p></div>
+        <div><h4>Status</h4><p>Not public. I built it for myself</p></div>
+      </div>
+
+      <div class="media" style="view-transition-name:cover-folio"><div class="cs-vid"><video src="../assets/work/folio/02-in-figma.mp4" poster="../assets/work/folio/02-in-figma-poster.webp" width="1600" height="1000" muted loop playsinline preload="metadata" aria-label="Animation: Open Folio in Figma, pick screens, add a few notes and get a draft to edit. Shown with Arkushi&#x27;s screens"></video></div></div>
+    </section>
+
+    <div class="container--narrow cs-body">
+      <section class="cs-section" id="about" data-toc="About">
+        <h2>A plugin for writing case studies</h2>
+        <div class="prose"><p>I wanted to see how far I could get with Claude, so I picked a problem I know well: writing case studies takes days, and I keep putting it off.</p><p>In Folio you pick your screens in Figma and write a few lines about the project. It puts the screens in mockups and arranges your notes into an outline. If you connect your own Claude API key, it writes the full draft, in the style of case studies you've already published, and sends it to Framer.</p><p>It started as one screen and grew into a full product, with a plugin, a server, a database and sign-in. Here's what it runs on:</p></div>
+        <table class="cs-table"><thead><tr><th scope="col">Part</th><th scope="col">Built with</th></tr></thead><tbody><tr><th scope="row">Plugin</th><td>Figma Plugin API, React, TypeScript, Tailwind, shadcn/ui</td></tr><tr><th scope="row">Server</th><td>Node.js and Express, on Google Cloud Run. It started on Render</td></tr><tr><th scope="row">Database</th><td>Supabase</td></tr><tr><th scope="row">AI</th><td>Claude API. You bring your own key, and it's stored encrypted</td></tr><tr><th scope="row">Publishing</th><td>Framer API, as a draft page</td></tr></tbody></table>
+      </section>
+    </div>
+
+    <section class="container more-work" data-more-work></section>
+  </main>
+
+  <footer data-footer></footer>
+  <script src="../js/data.js?v=111"></script>
+  <script src="../js/mark.js?v=110"></script>
+  <script src="../js/site.js?v=110"></script>
+  <script src="../js/quotes.js?v=110"></script>
+  <script src="../js/tweaks.js?v=110"></script>
+  <script src="../js/gift.js?v=110"></script>
+  <script src="../js/illia-llm.js?v=110"></script>
+  <script src="../js/case-study.js?v=110"></script>
+  <script src="../js/case-extras.js?v=110"></script>
+  <script src="../js/case-media.js?v=110"></script>
+</body>
+</html>

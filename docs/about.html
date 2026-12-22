@@ -3,14 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About — Illia Strikhar</title>
-  <meta name="description" content="Who Illia is, how he works (research → concept → wireframes → UI), and what he's done over ten years of product design.">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>About · Illia Strikhar, Senior / Lead Product Designer</title>
+  <meta name="description" content="Who Illia is, how he works and what he's done in over ten years of product design.">
+  <link rel="icon" href="assets/favicon.svg?v=8" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Geist:wght@400..700&family=Geist+Mono&family=Shantell+Sans:wght@700&family=Besley:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/tokens.css?v=5">
-  <link rel="stylesheet" href="css/site.css?v=5">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Geist:wght@400..700&family=Geist+Mono:wght@300..400&family=Shantell+Sans:wght@700&family=Besley:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css?v=100">
+  <link rel="stylesheet" href="css/site.css?v=100">
+  <link rel="stylesheet" href="css/v3.css?v=100">
+  <link rel="stylesheet" href="css/v4.css?v=100">
 </head>
 <body data-page="about">
   <header data-header></header>
@@ -19,9 +21,9 @@
     <section class="section container" style="padding-top: clamp(24px, 5vw, 64px)">
       <div class="about-hero">
         <div>
-          <span class="eyebrow reveal">About</span>
-          <h1 class="reveal mt-2" style="font-size: clamp(36px, 6vw, 68px)">Design is an attitude.<br>I apply it wherever I can make a difference.</h1>
-          <p class="lead reveal mt-3" style="--reveal-delay:120ms">I'm Illia, a senior product designer based in New York City (originally from Ukraine). Ten-plus years of 0→1 MVPs for founders who don't have a product yet, plus design systems and feature work for established companies. I find joy in products that are kind, simple, and fun — the ones that speak to people on an emotional level. I design for humans, not users.</p>
+          <h1 class="reveal about-h1">Design is an attitude.<br>I apply it wherever I can make a difference.</h1>
+          <p class="lead reveal mt-3" style="--reveal-delay:120ms">I'm Illia, a Senior Product Designer and Design Engineer based in New York City (originally from Ukraine). For more than ten years I've designed 0→1 MVPs for founders who don't have a product yet, and design systems and features for established companies. I find joy in products that are kind, simple and fun, and I think the best ones speak to people on an emotional level. I design for humans, not users.</p>
+          <dl class="about-facts reveal" style="--reveal-delay:160ms"><div><dt>Based in</dt><dd>New York City</dd></div><div><dt>From</dt><dd>Ukraine</dd></div><div><dt>Designing</dt><dd>10+ years</dd></div><div><dt>Now</dt><dd>Giftly</dd></div></dl>
           <div class="btns reveal" style="--reveal-delay:200ms">
             <a class="btn btn--primary" href="assets/Illia-Strikhar-CV.pdf" target="_blank" rel="noopener"><span class="btn__in">Download résumé</span></a>
             <a class="btn btn--ghost" href="https://www.linkedin.com/in/strikhar/" target="_blank" rel="noopener"><span class="btn__in">LinkedIn</span></a>
@@ -39,47 +41,14 @@
     <section class="section container" id="process">
       <div class="section-head reveal">
         <span class="eyebrow">My process</span>
-        <h2>Four steps, every time. The order matters more than the tools.</h2>
+        <h2>How I work, in a few lines.</h2>
       </div>
-      <div class="process">
-        <div class="card reveal">
-          <div class="num">1</div>
-          <h3>Research</h3>
-          <ul>
-            <li><strong>Product research & problem scoping</strong> — why was it built, what's the hypothesis?</li>
-            <li><strong>Competitor research</strong> — who does it right, who does it wrong (I categorise reviews by severity).</li>
-            <li><strong>User research</strong> — interviews, questionnaires pulled into a sheet for linear analysis.</li>
-            <li><strong>Analytics</strong>, if any exist yet.</li>
-          </ul>
-        </div>
-        <div class="card reveal" style="--reveal-delay:80ms">
-          <div class="num">2</div>
-          <h3>Concept</h3>
-          <ul>
-            <li><strong>Personas</strong> — the soul behind the product; everything later is checked against them.</li>
-            <li><strong>Outline</strong> — a text version of the app so everyone's on the same page before wireframes.</li>
-            <li><strong>User flows</strong> — standard ones, and <em>emotional</em> ones for onboarding and checkout, where things can go wrong.</li>
-          </ul>
-        </div>
-        <div class="card reveal" style="--reveal-delay:160ms">
-          <div class="num">3</div>
-          <h3>Wireframes</h3>
-          <ul>
-            <li><strong>Hi-fi wireframes</strong> — easier to usability-test and reusable in the UI stage.</li>
-            <li><strong>Clickable prototype</strong> in Figma.</li>
-            <li><strong>Usability testing</strong> with the people I interviewed and new people who match the personas. Iterate here, not later.</li>
-          </ul>
-        </div>
-        <div class="card reveal" style="--reveal-delay:240ms">
-          <div class="num">4</div>
-          <h3>UI</h3>
-          <ul>
-            <li><strong>UI</strong> built on the wireframes, inspired by users, competitors, NN/g, games, everyday things.</li>
-            <li><strong>Design system</strong> (atomic, light + dark when needed).</li>
-            <li><strong>Design → code</strong>: interaction specs prototyped live, then a CSS/Xcode audit so the shipped thing matches.</li>
-          </ul>
-        </div>
-      </div>
+      <article class="letter reveal" data-letter>
+        <p class="letter__hi">Hi, a note on how I work:</p>
+        <p class="letter__body">I start with the problem, a few user interviews and the analytics, if there are any. Then research: <b class="via"><img src="assets/tools/mobbin.png" alt="" width="16" height="16">Mobbin</b> for patterns, deep research in <b class="via"><img src="assets/tools/claude.png" alt="" width="16" height="16">Claude</b> for the rest.</p>
+        <p class="letter__body">Wireframes start in Claude and get refined in <b class="via"><img src="assets/tools/figma.png" alt="" width="16" height="16">Figma</b>. I build interactions in code, so I can feel how they work early. Then it&rsquo;s continuous development on <b class="via"><img src="assets/tools/github.png" alt="" width="16" height="16">GitHub</b>, with <b class="via"><img src="assets/tools/storybook.svg" alt="" width="16" height="16">Storybook</b> and the design system kept in sync.</p>
+        <p class="letter__sign">Illia</p>
+      </article>
     </section>
 
     <section class="section container" id="journey">
@@ -87,43 +56,38 @@
         <span class="eyebrow">My journey</span>
         <h2>Where I've been</h2>
       </div>
-      <div class="journey">
-        <div class="journey__row reveal">
-          <div class="journey__dates">May 2024 – now</div>
-          <div><h3>Giftly — Senior Product Designer</h3><p>End-to-end product design for the core consumer experience: Home, Calendar, Events, social gifting. Design system contributor. Started as a Toptal engagement, then a direct full-time hire. <a href="work/giftly.html" class="accent">Case study →</a></p></div>
-        </div>
-        <div class="journey__row reveal">
-          <div class="journey__dates">2023 – 2025</div>
-          <div><h3>Variant3D — Head of Product Design</h3><p>Led design for LOOP, the first web-based CAD/CAM platform for 3D-knitted products, used by Nike, New Balance, Deckers, Brooks, Ralph Lauren, Ford. Built it 0→1 as the first designer, then grew a distributed team. Fast Company World Changing Ideas finalist, 2024.</p></div>
-        </div>
-        <div class="journey__row reveal">
-          <div class="journey__dates">2017 – now</div>
-          <div><h3>Toptal — Senior Product Designer (freelance)</h3><p>Fast-scaling startups and enterprise clients: Atrium (AI sales coaching, 150+ teams), Seated, SOAX, OneStepGPS (+43% sales in 3 months), HousingAnywhere, Ring4, Hirement, Agenteur, two official US COVID-19 exposure apps for North Carolina and Virginia, and more. <a href="work/seated.html" class="accent">Seated →</a> · <a href="work/agenteur.html" class="accent">Agenteur →</a></p></div>
-        </div>
-        <div class="journey__row reveal">
-          <div class="journey__dates">2016 – 2022</div>
-          <div><h3>NiftyPM — Head of Product Design</h3><p>Founding designer. MVP to launch across Web, iOS, Android, and Mac — roadmaps, tasks, discussions, docs, forms, reporting, time tracking — and the design system. <a href="work/nifty.html" class="accent">Case study →</a></p></div>
-        </div>
-        <div class="journey__row reveal">
-          <div class="journey__dates">2016 – 2018</div>
-          <div><h3>Creative360 — Head of UX/UI Design</h3><p>NYC studio. MVPs for early-stage startups: Marked Private, The Modern Builder, Hunter's Edge, Theryon.</p></div>
-        </div>
-        <div class="journey__row reveal">
-          <div class="journey__dates">2015 – 2017</div>
-          <div><h3>Tapcore — Head of Product Design</h3><p>Developer-facing dashboard for a mobile piracy detection and monetisation platform: SDK integration, monitoring, real-time analytics.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="values">
-      <div class="section-head reveal">
-        <span class="eyebrow">Values I believe in</span>
-        <h2>Three things I keep coming back to</h2>
-      </div>
-      <div class="values">
-        <div class="card card--tint reveal"><div class="num" style="font-family:var(--font-display);font-size:40px;color:var(--accent-text)">1</div><h3 class="mt-1">Humans, not users</h3><p class="mt-1 muted">Data tells you where; empathy tells you why. I need both before I draw anything.</p></div>
-        <div class="card card--tint reveal" style="--reveal-delay:80ms"><div class="num" style="font-family:var(--font-display);font-size:40px;color:var(--accent-text)">2</div><h3 class="mt-1">Ship fast, validate</h3><p class="mt-1 muted">A product in people's hands beats a perfect deck. Find product-market fit, then polish.</p></div>
-        <div class="card card--tint reveal" style="--reveal-delay:160ms"><div class="num" style="font-family:var(--font-display);font-size:40px;color:var(--accent-text)">3</div><h3 class="mt-1">Stay until it's live</h3><p class="mt-1 muted">Design doesn't end at handoff. I audit the code, the pixels, and the interactions until it ships.</p></div>
+      <div class="tl">
+        <div class="tl__axis" aria-hidden="true"><div class="tl__ticks"><span style="left:0.00%">2015</span><span style="left:16.81%">2017</span><span style="left:33.61%">2019</span><span style="left:50.42%">2021</span><span style="left:67.23%">2023</span><span style="left:84.03%">2025</span><span class="tl__nowtag">Now</span></div></div>
+        <article class="tl__row reveal" style="--l:78.99%;--w:21.01%;--c:var(--sky);--k:0">
+          <div class="tl__head"><span class="tl__titlerow"><h3><a href="work/giftly.html">Giftly<span class="arr" aria-hidden="true"> →</span></a></h3><button type="button" class="tl__i" aria-label="About Giftly" aria-describedby="tip-giftly">i</button><span role="tooltip" id="tip-giftly" class="tl__tip">Core consumer experience: Home, Calendar, Events, social gifting. Design system contributor.</span></span><span class="tl__role">Senior Product Designer</span><span class="tl__dates">May 2024 – now</span></div>
+          <div class="tl__track" aria-hidden="true"><i class="tl__bar tl__bar--now"></i></div>
+          
+        </article>
+        <article class="tl__row reveal" style="--l:67.23%;--w:25.13%;--c:var(--heather);--k:1">
+          <div class="tl__head"><span class="tl__titlerow"><h3>Variant3D</h3><button type="button" class="tl__i" aria-label="About Variant3D" aria-describedby="tip-variant3d">i</button><span role="tooltip" id="tip-variant3d" class="tl__tip">Led design for LOOP, a web-based CAD for 3D-knitted products used by top footwear and apparel brands. Built it 0→1, then grew the team. Fast Company World Changing Ideas finalist, 2024.</span></span><span class="tl__role">Head of Product Design</span><span class="tl__dates">2023 – 2025</span></div>
+          <div class="tl__track" aria-hidden="true"><i class="tl__bar"></i></div>
+          
+        </article>
+        <article class="tl__row reveal" style="--l:16.81%;--w:83.19%;--c:var(--coral);--k:2">
+          <div class="tl__head"><span class="tl__titlerow"><h3>Toptal</h3><button type="button" class="tl__i" aria-label="About Toptal" aria-describedby="tip-toptal">i</button><span role="tooltip" id="tip-toptal" class="tl__tip">Startups and enterprise: Atrium, Seated, SOAX, OneStepGPS, HousingAnywhere, Hirement, Agenteur, two official US COVID-19 exposure apps.</span></span><span class="tl__role">Senior Product Designer, freelance</span><span class="tl__dates">2017 – now</span><span class="tl__links"><a href="work/seated.html">Seated →</a> · <a href="work/agenteur.html">Agenteur →</a></span></div>
+          <div class="tl__track" aria-hidden="true"><i class="tl__bar tl__bar--now"></i></div>
+          
+        </article>
+        <article class="tl__row reveal" style="--l:8.40%;--w:58.74%;--c:var(--oat);--k:3">
+          <div class="tl__head"><span class="tl__titlerow"><h3><a href="work/nifty.html">NiftyPM<span class="arr" aria-hidden="true"> →</span></a></h3><button type="button" class="tl__i" aria-label="About NiftyPM" aria-describedby="tip-niftypm">i</button><span role="tooltip" id="tip-niftypm" class="tl__tip">Founding designer. MVP to launch on Web, iOS, Android and Mac, plus the design system.</span></span><span class="tl__role">Head of Product Design</span><span class="tl__dates">2016 – 2022</span></div>
+          <div class="tl__track" aria-hidden="true"><i class="tl__bar"></i></div>
+          
+        </article>
+        <article class="tl__row reveal" style="--l:8.40%;--w:25.13%;--c:var(--olive);--k:4">
+          <div class="tl__head"><span class="tl__titlerow"><h3>Creative360</h3><button type="button" class="tl__i" aria-label="About Creative360" aria-describedby="tip-creative360">i</button><span role="tooltip" id="tip-creative360" class="tl__tip">NYC studio. MVPs for early-stage startups.</span></span><span class="tl__role">Head of UX/UI Design</span><span class="tl__dates">2016 – 2018</span></div>
+          <div class="tl__track" aria-hidden="true"><i class="tl__bar"></i></div>
+          
+        </article>
+        <article class="tl__row reveal" style="--l:0.00%;--w:25.13%;--c:var(--fig);--k:5">
+          <div class="tl__head"><span class="tl__titlerow"><h3>Tapcore</h3><button type="button" class="tl__i" aria-label="About Tapcore" aria-describedby="tip-tapcore">i</button><span role="tooltip" id="tip-tapcore" class="tl__tip">Developer dashboard for a mobile piracy detection and monetization platform.</span></span><span class="tl__role">Head of Product Design</span><span class="tl__dates">2015 – 2017</span></div>
+          <div class="tl__track" aria-hidden="true"><i class="tl__bar"></i></div>
+          
+        </article>
       </div>
     </section>
 
@@ -132,46 +96,125 @@
         <span class="eyebrow">Skillset</span>
         <h2>What I'm good at, and what I use</h2>
       </div>
-      <div class="skills-cols">
-        <div class="card reveal">
-          <h3>Skills</h3>
-          <ul>
-            <li class="pill">Visual design — UX, UI, interactions, design systems</li><li class="pill">iOS & Android apps</li><li class="pill">Web apps & SaaS</li><li class="pill">User research & usability testing</li><li class="pill">Design analytics (Mixpanel, Hotjar)</li><li class="pill">HTML & CSS</li><li class="pill">Vibe coding</li><li class="pill">Email marketing & copywriting</li><li class="pill">Site builders</li><li class="pill">Map design</li>
-          </ul>
-        </div>
-        <div class="card reveal" style="--reveal-delay:100ms">
-          <h3>Tools</h3>
-          <ul>
-            <li class="pill">Figma & FigJam</li><li class="pill">Claude, Cursor, Lovable</li><li class="pill">Webflow, Framer</li><li class="pill">Mixpanel, Hotjar, FullStory, GA</li><li class="pill">Intercom & Mailchimp</li><li class="pill">UserTesting & Formspring</li><li class="pill">Mapbox & Google Maps</li><li class="pill">Photoshop, Illustrator, Lightroom</li><li class="pill">Xcode (beginner)</li><li class="pill">Linear, Miro, Notion, Asana…</li>
-          </ul>
-        </div>
+      <div class="stack">
+        <div class="stack__row reveal"><h3>Skills</h3><ul class="stack__tags"><li>Visual design: UX, UI, interactions, design systems</li><li>iOS &amp; Android apps</li><li>Web apps &amp; SaaS</li><li>User research &amp; usability testing</li><li>Design engineering and AI</li></ul></div>
+        <div class="stack__tools" data-toolkit></div>
       </div>
+    </section>
+
+    <section class="section container" id="playlist" data-playlist hidden>
+      <div class="section-head reveal">
+        <span class="eyebrow">On repeat</span>
+        <h2>What I listen to while I work</h2>
+      </div>
+      <div class="reveal playlist" data-playlist-frame></div>
     </section>
 
     <section class="section container" id="outside">
       <div class="section-head reveal">
         <span class="eyebrow">Outside of work</span>
-        <h2>Side projects, travel, and a poetry app</h2>
+        <h2>A non-profit poetry app</h2>
       </div>
-      <div class="grid grid--3">
-        <a class="card reveal" href="https://overspace.co/" target="_blank" rel="noopener"><span style="font-size:28px">🪐</span><h3 class="mt-1">Overspace</h3><p class="mt-1 muted">A design studio I co-run.</p></a>
-        <a class="card reveal" href="https://apps.apple.com/us/app/id1500310604" target="_blank" rel="noopener" style="--reveal-delay:80ms"><span style="font-size:28px">📖</span><h3 class="mt-1">Аркуші</h3><p class="mt-1 muted">Non-profit Ukrainian poetry iOS app.</p></a>
-        <a class="card reveal" href="http://crazzzytravel.com/" target="_blank" rel="noopener" style="--reveal-delay:160ms"><span style="font-size:28px">🧭</span><h3 class="mt-1">crazzzytravel</h3><p class="mt-1 muted">A travel blog that helped thousands travel better.</p></a>
-      </div>
+      <article class="appcard reveal" aria-label="Аркуші on the App Store">
+        <div class="appcard__top">
+          <img class="appcard__icon" src="assets/about/arkushi.jpg" alt="" width="96" height="96">
+          <div class="appcard__meta">
+            <h3>Аркуші — українська поезія</h3>
+            <p class="appcard__by">Illia Strikhar</p>
+            <p class="appcard__facts"><span class="appcard__stars" aria-label="Rated 5 out of 5">★★★★★</span> <span>5.0 · 8 ratings</span><i></i><span>Books</span><i></i><span>Free</span></p>
+          </div>
+          <a class="appcard__get" href="https://apps.apple.com/us/app/id1500310604" target="_blank" rel="noopener">View on the App Store ↗</a>
+        </div>
+        <p class="appcard__desc">The largest legal collection of Ukrainian poetry: more than 4,900 poems by well-known and lesser-known Ukrainian poets, from the Executed Renaissance to love lyrics, from the New York Group to Kyiv urbanism. <span lang="uk" class="muted">«Аркуші» — це віртуальна бібліотека з тисячами вибраних віршів відомих та маловідомих українських поетів.</span></p>
+        <div class="appcard__shots" role="list" aria-label="App Store screenshots">
+          <img role="listitem" src="assets/about/arkushi/s1.jpg" alt="Аркуші screenshot 1" loading="lazy" draggable="false">
+          <img role="listitem" src="assets/about/arkushi/s2.jpg" alt="Аркуші screenshot 2" loading="lazy" draggable="false">
+          <img role="listitem" src="assets/about/arkushi/s3.jpg" alt="Аркуші screenshot 3" loading="lazy" draggable="false">
+          <img role="listitem" src="assets/about/arkushi/s4.jpg" alt="Аркуші screenshot 4" loading="lazy" draggable="false">
+          <img role="listitem" src="assets/about/arkushi/s5.jpg" alt="Аркуші screenshot 5" loading="lazy" draggable="false">
+          <img role="listitem" src="assets/about/arkushi/s6.jpg" alt="Аркуші screenshot 6" loading="lazy" draggable="false">
+        </div>
+      </article>
     </section>
 
     <section class="section container text-center" id="cta">
       <h2 class="reveal">Let's talk if you're building something that makes life a little better.</h2>
       <div class="row reveal mt-3" style="justify-content:center">
-        <a class="btn btn--primary" href="mailto:hi@illia.co"><span class="btn__in">Email hi@illia.co</span></a>
+        <a class="btn btn--primary" href="mailto:hi@illia.co?subject=Hello%20from%20your%20portfolio&body=Hi%20Illia%2C%0D%0A%0D%0AI%20came%20across%20your%20portfolio%20and%20wanted%20to%20get%20in%20touch%20about%3A%0D%0A%0D%0A%5BWhat%20are%20you%20working%20on%2C%20or%20what%20do%20you%20need%20help%20with%3F%5D%0D%0A%0D%0AA%20little%20context%3A%0D%0A-%20Who%20I%20am%20/%20my%20company%3A%0D%0A-%20Timeline%3A%0D%0A-%20Where%20I%27m%20at%20%28idea%2C%20MVP%2C%20live%20product%29%3A%0D%0A%0D%0AHappy%20to%20jump%20on%20a%20call%20whenever%20works%20for%20you.%0D%0A%0D%0AThanks%2C%0D%0A%5BYour%20name%5D"><span class="btn__in">Email hi@illia.co</span></a>
         <button class="btn btn--ghost" type="button" data-llm-open><span class="btn__in">✦ Ask Illia LLM first</span></button>
       </div>
     </section>
   </main>
 
   <footer data-footer></footer>
-  <script src="js/data.js?v=5"></script>
-  <script src="js/site.js?v=5"></script>
-  <script src="js/illia-llm.js?v=5"></script>
+  <script src="js/data.js?v=111"></script>
+  <script src="js/mark.js?v=110"></script>
+  <script src="js/site.js?v=110"></script>
+  <script src="js/quotes.js?v=110"></script>
+  <script src="js/tweaks.js?v=110"></script>
+  <script src="js/gift.js?v=110"></script>
+  <script src="js/illia-llm.js?v=110"></script>
+  <script>
+    /* Spotify playlist: paste your playlist link here (open Spotify > playlist > Share > Copy link). Leave empty to hide the section. */
+    (function () {
+      const PLAYLIST_URL = "https://open.spotify.com/playlist/1DiAnLGEl8FfgCc36Jimwm";
+      const m = PLAYLIST_URL.match(/playlist\/([A-Za-z0-9]+)/);
+      if (!m) return;
+      const sec = document.querySelector("[data-playlist]");
+      document.querySelector("[data-playlist-frame]").innerHTML = `<iframe title="Spotify playlist" style="border:0;border-radius:16px;width:100%;display:block" src="https://open.spotify.com/embed/playlist/${m[1]}?utm_source=generator&theme=0" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>`;
+      sec.hidden = false;
+    })();
+  </script>
+  <script>
+    /* Toolkit: neutral tiles by default. To use an official logo, save it as assets/tools/<slug>.svg (or .png). */
+    (function () {
+      const GROUPS = [
+        ["Design in", [["Figma", "figma"], ["FigJam", "figjam"]]],
+        ["Build with", [["Claude", "claude"], ["Cursor", "cursor"], ["Lovable", "lovable"], ["Webflow", "webflow"], ["Framer", "framer"]]],
+        ["Learn from", [["Mixpanel", "mixpanel"], ["Hotjar", "hotjar"], ["FullStory", "fullstory"], ["Google Analytics", "ga"]]],
+        ["Talk with", [["Intercom", "intercom"], ["Mailchimp", "mailchimp"]]],
+      ];
+      const PAIRS = [["var(--coral)", "var(--heather)"], ["var(--sky)", "var(--oat)"], ["var(--oat)", "var(--olive)"], ["var(--heather)", "var(--coral)"], ["var(--olive)", "var(--sky)"], ["var(--fig)", "var(--oat)"]];
+      const mono = (n) => { const w = n.split(/\s+/); if (w.length > 1) return (w[0][0] + w[1][0]).toUpperCase(); const caps = n.match(/[A-Z]/g) || []; return n[0].toUpperCase() + (caps[1] || n[1]); };
+      let i = 0;
+      const tile = (name, slug) => { const p = PAIRS[i++ % PAIRS.length]; return `<span class="tool__tile" style="--c1:${p[0]};--c2:${p[1]}" data-mono>${mono(name)}</span>`; };
+      const el = document.querySelector("[data-toolkit]");
+      el.innerHTML = GROUPS.map(([g, tools]) => `<div class="stack__row reveal"><h3>${g}</h3><div class="toolkit__row">${tools.map(([n, s]) => `<span class="tool" tabindex="0" aria-label="${n}"><img src="assets/tools/${s}.svg" alt="" data-slug="${s}" hidden>${tile(n, s)}<span class="tool__tip">${n}</span></span>`).join("")}</div></div>`).join("");
+      /* if a real logo file exists, show it instead of the tile */
+      el.querySelectorAll("img[data-slug]").forEach((img) => {
+        const tries = [`assets/tools/${img.dataset.slug}.png`, `assets/tools/${img.dataset.slug}.svg`];
+        (function next(k) { if (k >= tries.length) return; const t = new Image(); t.onload = () => { img.src = tries[k]; img.hidden = false; img.nextElementSibling.remove(); }; t.onerror = () => next(k + 1); t.src = tries[k]; })(0);
+      });
+    })();
+  </script>
+  <script>
+    /* Swimlane view of the journey, built from the same rows above (so the text exists once). Shown when html[data-journey="swim"]. */
+    (function () {
+      const rows = [...document.querySelectorAll(".tl__row")]; const tl = document.querySelector(".tl"); if (!rows.length || !tl) return;
+      const jobs = rows.map((r) => { const cs = r.style; return { name: r.querySelector("h3").textContent, role: r.querySelector(".tl__role").textContent, dates: r.querySelector(".tl__dates").textContent, l: parseFloat(cs.getPropertyValue("--l")), w: parseFloat(cs.getPropertyValue("--w")), c: cs.getPropertyValue("--c").trim(), now: !!r.querySelector(".tl__bar--now"), body: r.querySelector(".tl__tip").innerHTML, link: (r.querySelector("h3 a")||{}).href, extra: (r.querySelector(".tl__links")||{}).innerHTML || "" }; });
+      const lanes = []; [...jobs].sort((a, b) => a.l - b.l).forEach((j) => { let k = lanes.findIndex((end) => end <= j.l + 0.1); if (k < 0) { k = lanes.length; lanes.push(0); } lanes[k] = j.l + j.w; j.lane = k; });
+      const years = tl.querySelector(".tl__ticks").innerHTML;
+      const sw = document.createElement("div"); sw.className = "swim"; sw.setAttribute("data-swim", "");
+      sw.innerHTML = `<div class="swim__chart"><div class="swim__axis">${years}</div><div class="swim__lanes" style="--n:${lanes.length}"><i class="swim__now" aria-hidden="true"></i>${jobs.map((j, i) => `<button type="button" class="swim__bar${j.now ? " is-now" : ""}" data-i="${i}" style="--l:${j.l}%;--w:${j.w}%;--c:${j.c};--lane:${j.lane};--k:${i}" aria-pressed="false"><span>${j.name}</span></button>`).join("")}</div></div><div class="swim__card" aria-live="polite"></div>`;
+      tl.after(sw);
+      const card = sw.querySelector(".swim__card"); const bars = [...sw.querySelectorAll(".swim__bar")];
+      function pick(i) { const j = jobs[i]; bars.forEach((b, k) => b.setAttribute("aria-pressed", k === i)); card.style.setProperty("--c", j.c); card.innerHTML = `<h3>${j.name}</h3><span class="swim__meta">${j.role} · ${j.dates}</span><p>${j.body}</p>${j.link ? `<a class="accent" href="${j.link}">Case study →</a>` : ""}${j.extra ? `<p class="swim__links">${j.extra}</p>` : ""}`; }
+      bars.forEach((b) => b.addEventListener("click", () => pick(+b.dataset.i))); pick(0);
+    })();
+  </script>
+  <script>
+    /* The process note "types itself" when it scrolls into view. The full text is in the page the whole time; this only reveals it. */
+    (function () {
+      const els = [...document.querySelectorAll("[data-letter] .letter__body")]; const el = document.querySelector("[data-letter]"); if (!els.length) return;
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const units = []; els.forEach((root) => (function walk(n) { [...n.childNodes].forEach((c) => {
+        if (c.nodeType === 3) { const parts = c.textContent.split(/(\s+)/); const f = document.createDocumentFragment(); parts.forEach((w) => { if (!w) return; if (/^\s+$/.test(w)) { f.append(w); return; } const sp = document.createElement("span"); sp.className = "tw"; sp.textContent = w; f.append(sp); units.push(sp); }); c.replaceWith(f); }
+        else if (c.classList && c.classList.contains("via")) { c.classList.add("tw"); units.push(c); }
+        else walk(c); }); })(root));
+      els.forEach((x) => x.classList.add("is-typing")); const sign = document.querySelector(".letter__sign"); sign.classList.add("tw");
+      const run = () => { let i = 0; const caret = document.createElement("i"); caret.className = "letter__caret"; (function tick() { if (i < units.length) { units[i].classList.add("on"); units[i].after(caret); i++; setTimeout(tick, /[,.:;]$/.test(units[i - 1].textContent) ? 70 : 16); } else { setTimeout(() => { sign.classList.add("on"); caret.remove(); }, 150); } })(); };
+      new IntersectionObserver((es, io) => { if (es[0].isIntersecting) { io.disconnect(); setTimeout(run, 350); } }, { threshold: 0.5 }).observe(el);
+    })();
+  </script>
 </body>
 </html>
